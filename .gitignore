@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# Node/React
+node_modules/
+dist/
+.DS_Store
+
+# Large Data (Optional - usually better to keep on Kaggle)
+# ml-model/attrition.csv
